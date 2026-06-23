@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>🏆 Copa do Mundo FIFA - Todos os Países</title>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Poppins:wght@300;400;600;700;900&display=swap" rel="stylesheet" />
+  <link href="https://api.fontshare.com/v2/css?f[]=tusker-grotesk@900,800,700,600,500,400,300,200,100&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header class="hero">
+    <div class="hero-particles" id="particles"></div>
+    <div class="hero-content">
+      <div class="trophy-icon">🏆</div>
+      <h1 class="hero-title">COPA DO MUNDO FIFA</h1>
+      <p class="hero-subtitle">A maior competição do futebol mundial</p>
+      <div class="hero-stats">
+        <div class="stat-box"><span class="stat-num">48</span><span class="stat-label">Países</span></div>
+        <div class="stat-box"><span class="stat-num">22</span><span class="stat-label">Edições</span></div>
+        <div class="stat-box"><span class="stat-num">1930</span><span class="stat-label">Primeira Copa</span></div>
+      </div>
+    </div>
+    <div class="scroll-down">▼ Explore os países</div>
+  </header>
+
+  <section class="filters-section">
+    <div class="container">
+      <h2 class="section-title">Todos os Países da Copa</h2>
+      <div class="filter-buttons">
+        <button class="filter-btn active" data-filter="all">Todos</button>
+        <button class="filter-btn" data-filter="campeao">🏆 Campeões</button>
+        <button class="filter-btn" data-filter="americas">🌎 Américas</button>
+        <button class="filter-btn" data-filter="europa">🌍 Europa</button>
+        <button class="filter-btn" data-filter="africa">🌍 África</button>
+        <button class="filter-btn" data-filter="asia">🌏 Ásia/Oceania</button>
+      </div>
+      <div class="search-box">
+        <input type="text" id="searchInput" placeholder="🔍 Buscar país..." />
+      </div>
+    </div>
+  </section>
+
+  <section class="countries-section">
+    <div class="container">
+      <div class="countries-grid" id="countriesGrid"></div>
+    </div>
+  </section>
+
+  <div class="modal-overlay" id="modalOverlay">
+    <div class="modal" id="modal">
+      <button class="modal-close" id="modalClose">✕</button>
+      <div class="modal-content" id="modalContent"></div>
+    </div>
+  </div>
+ <div class="app">
+      <h1>(QUIZ) COPA DA INFO 2002</h1>
+      <div class="quiz da copa da info 2002">
+        <h2 id="question">Question goes here</h2>
+        <div id="answer-buttons">
+          <button class="btn">Answer 1</button>
+          <button class="btn">Answer 2</button>
+          <button class="btn">Answer 3</button>
+          <button class="btn">Answer 4</button>
+        </div>
+        <button id="next-btn">Next</button>
+      </div>
+    </div>
+
+  <div class="watermark">
+    <span class="watermark-label">Desenvolvido por</span>
+    Gabriel Gonçalves• Vinicius Samuel • Maria Clara Soares • Arthur Bruno •
+    William Henrique • Arthur Nogueira • João Marcelo • Luan Victor
+  </div>
+
+  <footer class="footer">
+    <div class="footer-trophy">🏆</div>
+    <p>Copa do Mundo FIFA — A paixão que une o mundo</p>
+    <p class="footer-sub">Desde 1930 emocionando gerações</p>
+    <div class="footer-id">
+    </div>
+  </footer>
+  
+  <script src="script.js"></script>
+</body>
+</html>
